@@ -6,7 +6,7 @@ I work mainly with **JavaScript, TypeScript and React**. I also use HTML, CSS, T
 
 ## Selected work
 
-**SolarCare** · Team prototype built with Next.js, React, TypeScript and PostgreSQL
+**[SolarCare](https://github.com/hasaa-we/SolarCare)** · Team prototype built with Next.js, React, TypeScript and PostgreSQL
 
 We designed a workflow for solar installers to schedule maintenance, guide technicians through a mobile checklist and share a report with customers. I worked with my teammates on application functionality and interface design.
 
